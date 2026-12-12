@@ -9,7 +9,7 @@
 > one street**, all trading live during the same shift (see
 > [Multiple stores](#3-multiple-stores)). The Seafood Shack and the franchise
 > reskins of the old multi-map build stay archived in
-> [`archive/index-multimap-backup.html`](archive/index-multimap-backup.html).
+> `archive/index-multimap-backup.html` (removed 2026-12-12; in git history at commit `15e7ff3`).
 
 > **Layout update:** the single `index.html` script has been split into ordered
 > files under [`www/js/game/`](../www/js/game/) (see the table in the

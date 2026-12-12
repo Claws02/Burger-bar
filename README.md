@@ -7,6 +7,8 @@ walk between them while they all trade. Play together online with a friend
 (4-letter room codes on the web, Game Center in the app), or run a bar you
 both own (iCloud, app only). See `docs/MULTIPLAYER.md`.
 
+Where things stand and what's next: [`docs/STATUS.md`](docs/STATUS.md). What was done: [`docs/LOG.md`](docs/LOG.md).
+
 Built with [Three.js](https://threejs.org/) r128 and plain JavaScript (no
 bundler), wrapped for iOS with [Capacitor](https://capacitorjs.com/) 8.
 
@@ -108,4 +110,4 @@ Full checklist, metadata and privacy answers: [`docs/APP_STORE.md`](docs/APP_STO
 
 - [`docs/APP_STORE.md`](docs/APP_STORE.md) — release checklist, store listing, privacy
 - [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) — stations, state machines, economy, save format
-- [`docs/AUDIT.md`](docs/AUDIT.md) — the earlier technical & design audit
+- [`docs/archive/AUDIT.md`](docs/archive/AUDIT.md) — the earlier technical & design audit
