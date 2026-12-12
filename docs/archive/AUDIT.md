@@ -1,9 +1,9 @@
 # Burger Bar — Full Technical & Design Audit
 
 > **STATUS: acted on.** Everything in §1, §2, §4.1, §4.2 and §4.5 below has been
-> fixed and is covered by the test suite in [`tests/`](tests/) (`node tests/run.js`,
+> fixed and is covered by the test suite in [`tests/`](../../tests/) (`node tests/run.js`,
 > 21 tests). The architecture work in §3.3 (module split) is the one item
-> deliberately **not** done — reasoning in [§7](#7-what-was-fixed-and-what-was-not).
+> deliberately **not** done — reasoning in [§7](../#7-what-was-fixed-and-what-was-not).
 > The findings are left written in the present tense as the original diagnosis.
 
 > A deep pass over the entire codebase (`index.html`, 5,423 lines; ~4,495 lines
